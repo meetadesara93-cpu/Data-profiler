@@ -1,0 +1,3002 @@
+[
+    {
+        "customerID": "GP7R7GX3O7",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "ATN548IYRY",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "O5DNIVXDGR",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "L4S0HXIBDI",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "NKSOU8XASZ",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "BX70M343FZ",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "6FX6HZG9CY",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "MWLVPS0LU1",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "FNSE45M70F",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "8S5JKEL9NW",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "NX6BU190WM",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "FQG9TLCAEC",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "X3S10TR6QN",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "XLUXFFQCL3",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "K3Z80PX67X",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "MDHGUUD2KF",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "DX0NV92NNF",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "BGAQM2MRCL",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "KD077HSDFV",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "D3BX2P8GSZ",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "BNIQD71PDW",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "RYYUHUP0ZO",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "Z83B1OE7GR",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "NLFVVQ18N6",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "BMOITWDKOG",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "3R6N5XA9SU",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "HDCWH02PNL",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "FIRZ9NXZ0C",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "VGC6JTK4DO",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "4SEJ4GZNNJ",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "17BD13NL7M",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "NE39M8FEPP",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "E9F34RLZNM",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "A6DRU7RIW3",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "W32HXHY6T2",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "WEHOUVWM97",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "4TDVPI579R",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "JA7BI4GCJS",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "MEHXTN0RDW",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "6C75M8FEAR",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "4DK9MS1DGO",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "FWEHIRVA2S",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "JIT4793G5S",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "34UYL6ZVKC",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "FSYFOHV846",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "DOYXZDSD8T",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "F9T1Z4P3DW",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "O1QFBXI8CW",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "TN0GQZO7WM",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "AOE09PAJ0G",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "F0FSRLI54X",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "KBVYLCKIF2",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "W4RWS11UEI",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "SYOIAJFJ6Z",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "LV4E59XDVP",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "IU0LYBOFFL",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "OVUCGO7QFY",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "8783R1UQ4D",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "WCTQ0GGCTP",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "YPVEFU21K6",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "LPOK6NQ5UX",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "W2KH56QKQZ",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "Q1AHVT13GE",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "59VDDWX8E3",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "83K1ULJ7FN",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "O6BNTVCLH3",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "MB36S2AZ76",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "9G3KCNA2IY",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "H7A8CQ2L6E",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "8WCEPPMMJM",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "WKPBD8CQED",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "FP2S7PO7TC",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "KEGPZ2H43K",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "7ZE2IN2CD5",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "SCGXPZEFPI",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "2FFYHEFS0I",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "LYW1D6DJAL",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "W1NNPOJCVZ",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "SYP4D765JP",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "7X8XMLWSOC",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "PI0TA1CNIJ",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "C5A441U09J",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "X04JZM2O12",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "BY5P7LVH9R",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "VZ4U1W46WZ",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "8SLO1Q6ADX",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "EHKUDG0Z2N",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "SLAUWWK5M1",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "36G6KDJA7O",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "8SXHJQ8YIM",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "7CI67A6OTL",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "GO8WLHKYPH",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "UJYWDUL944",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "PFG1CN872F",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "SNL4H9FJEK",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "AZLF4G3FUG",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "IWZZ5LUFQ2",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "YET553560H",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "X8S4TJQ5O7",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "FQD9FILWB5",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "CUC8CXFCJP",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "FUBNAT5MON",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "QHG1FNAORD",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "AVAJ3B366J",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "EGT1CSLCWU",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "6PPMT86ENJ",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "0NNQ1A5LOY",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "V77CBPEE2S",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "J9Q5BG8DXU",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "IDJJATHA15",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "5ZJJGV62XN",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "0884ZKLMI8",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "G52Y4E4BNV",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "UZ26PNEVH2",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "D8INUUP9K9",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "XPSRX0AVD1",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "HN94IOIN5W",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "S5160YXP39",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "LA93ZC1DEI",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "AUN96E7N53",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "6I69B746EC",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "4XHTKK1V4S",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "PKT86CHOQ7",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "QUKQXHBSD6",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "0CUZ4B1658",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "VP9A3O7EZ4",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "84ZV968QV8",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "IVN9VMYGOD",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "1A9IL2V8DM",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "DTE3S1ZUOA",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "2CSGELP1YL",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "DVVCGQET5K",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "AGTA54YCPX",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "ZFQKKQE75I",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "FDXUL5ZQ58",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "FGO3Y4L9IA",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "VC82E3QFHE",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "J0UYNAV6FQ",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "XS6CNDQ0HM",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "YGFWQ96ED4",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "9T35V8THCL",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "EHZ9BII41W",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "379S744ETX",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "7HQ0R83ZTA",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "ZG8GSFR7LL",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "VQ4YWIT6VY",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "CZJPXE06LS",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "0PDQABMABP",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "X2739A3FLA",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "LB7W3I2RDK",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "P38HLW9Z43",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "IDOXYOY8M8",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "GEZPVLI2NL",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "XBJK6NURSH",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "MQJGO59RBX",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "DRTUSX33P3",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "UQHH8XO6HV",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "5PGZPD4ANL",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "P7E0IR110G",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "W1UMLW3GB1",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "TPE723OG4P",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "WBSOYZF9EP",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "URFWDNJSME",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "WQCDJ04UGL",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "6U0S7HO3JM",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "HP8OZKR6EM",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "13XSCYBZK3",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "DQY00JS4MH",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "EHIJ2X0LLQ",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "8CB25D2W1P",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "1VNEWR94K6",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "BOR5CUKL0N",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "M10ZST8GHQ",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "TC9IUHS4Z1",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "GXV4ZRCWP2",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "EKNXCLWUAN",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "K2F4M0UOKH",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "8GMHKV8WOC",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "KVBJGJHEMX",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "I7CZ4I5KL8",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "XEUYO0E1PH",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "M0PQN1H2PS",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "ZTG9CZQSPO",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "QLTU8QJXNS",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "XRRAQ8X43W",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "SXEM1DPLVM",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "GHS0NU2754",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "S78HGBMXZY",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "VRKAMJYRTM",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "W9PDRZ1UV7",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "Z75DZHB930",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "U2HYHIBXAQ",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "4SIIGWC13T",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "J9F6V1O4NZ",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "JJTWC6RU2T",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "A0E1KYUDU9",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "SJDXVRGPQ2",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "B7HMIWQCFW",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "CKCRC9VVQR",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "TJL12X7N1E",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "XN6EIBGJQ8",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "CCZ7NVUT4F",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "NWAB0SKVH1",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "JWJPYT77Y9",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "ZYI31CP24C",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "4V5MD6WM56",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "0GGK2TVCD1",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "Z1FQIU5NJE",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "S2LOXA2XI6",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "MVFY5FWEPN",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "4IYO1L2BWN",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "MR70UUA4SL",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "OPHZPW1LH3",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "4NPCAXQZCV",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "MMY1PQWLQ2",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "UXV59JXMJV",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "FLXQ7I2TTI",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "MC4UA63G4E",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "INXOA0DS3O",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "1MDYQNU7LF",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "7DWF6YUQLM",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "WX2QQW8O43",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "2X59CG6XRH",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "FO8HCLBEL4",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "1B963R87SH",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "5BJNYN7W1B",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "22GVQ0D50P",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "E8SOOY4GOM",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "WWA3HJD46X",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "QEW5FKPNCM",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "TYO69QB4TY",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "MS5QQBLHFA",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "UX3E19CDK8",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "3769J4MY3E",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "LMZFELU1F4",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "G2W805K99J",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "6VZIVO3D9V",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "8HVQPMJQ77",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "BCEVPT3Q8Y",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "VI3KEEQTH8",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "ER8QAXUPIW",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "KV1VUI6A0C",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "WVB7Y954I1",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "6CA2R5CX99",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "DD3RYH8MQN",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "06SS9KJP5P",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "33IHP1ZJIH",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "A6EFIVDA93",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "MJQ4D2TRLA",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "X0DJJN1L9C",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "95FPF1UK4O",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "VBCTY5LILN",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "ZKIAI5OX4L",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "TVRZ4OZOL4",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "NKJUL5EL8V",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "3HZ2C1QMUD",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "XOKUQ8SJOP",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "D20KOPQ9Y8",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "CUP147PENR",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "EDJR7IXNWK",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "WUB50VQQSF",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "548U1G19LQ",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "R68XL5IA9D",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "UU8RTBTYWC",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "6GTC0JJYQP",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "EGZ1YEXBEH",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "EMB2OZG9OT",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "XVASOYTFG3",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "4ZHZ2S4Z1W",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "W1XTFVSN6V",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "4EIWQ5U5AI",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "L8ERBTZEIS",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "07P24GZ7EB",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "TSH1CUXWY2",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "V50J9PFDPD",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "O6F8BWSH2P",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "1I4HSAA9Z1",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "AEVWEFTFJ9",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "EYVLQCR4VR",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "PMBTOSVIF7",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "C6HDFXMRCJ",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "U7G7P91UJH",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "30IL28MT58",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "K5T1P21L3L",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "L0M7Z7A99Q",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "42CWTU0L6K",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "MPS7THYTUF",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "KWPSR0AX6Q",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "1B5ZEDNHIL",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "7VGBUZINCT",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "GT9GPUNEN3",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "5FC01YAMA7",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "94Q1EVK7CQ",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "1OPX7FMMH9",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "QHE78NGXJC",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "ANMXY0SHA2",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "6U56ZZW66X",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "N1ZDKRQS14",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "8GJ7OAQCGW",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "K8J59BQE6L",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "EUO6E35IHF",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "JMI6NBKCZ9",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "EY76ZGL5EM",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "R0YX7BNMG9",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "TXBOA2X1C5",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "DUH7XK7892",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "K3GG3568W5",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "XQZP589MD6",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "B6IX64X8SK",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "STLNM8F1PH",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "31Z8HBVSJ1",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "JJ5ILH0ZNP",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "BJC6V17MSP",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "UGF49EFSLD",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "0IML9O2V80",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "8FP21VNAYD",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "6W47YR0VPF",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "3X5SNZWGUI",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "9WV205PDXX",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "NH62ZK8827",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "XFPETJOY88",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "3WW9HOB4LI",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "XERFCALHXC",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "4NZ0JVGGDP",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "P6ZSIJ2K3T",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "2IOLWXIQZ6",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "A0G6VIKD99",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "416BTK6FKA",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "B06TOETFAE",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "L36KHXN9ZY",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "AGH6130Z3C",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "E2R48A1DKQ",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "BQJDULAH8B",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "X1UIYXA3GY",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "NPR07Y6RIU",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "2QFHEZQIH5",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "O6L2581IL5",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "G10O0FVZDP",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "AWUKFRYJ38",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "HOVFD3Q0FT",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "S0K6Y2SB72",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "JNCKBV20YD",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "GPTP226YJG",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "B2VV95Y1YE",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "OW2QA8TT4B",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "L42C4YUX4P",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "CJS5N3YUPQ",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "RCMSHQXZIY",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "86YVNJRH81",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "VZTGI8F6Z1",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "A0ZDN1751J",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "27VO0B7R2Y",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "1HT659YZ10",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "QXXAVO77ZF",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "O410W5Z4XH",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "9H0QLFR73Q",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "IJBPJM1PAW",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "HW3DKT51QH",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "VH7SMETYEU",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "8NL6LLE8E1",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "E5D5IHFE8Z",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "QVM9GMIMJK",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "TO041747DW",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "ENNWLPVCHX",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "O8YRL9RUQO",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "P627VS6OBW",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "16TNIWKHWG",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "4K28U03PX1",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "RJ9PYY4PQJ",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "MFXU102QO4",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "KH6XGTYJDW",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "787J3Q849Z",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "6RKBNWWGZ5",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "AVWZZDHL4P",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "W1QS3YTJTT",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "BUQYMBMP18",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "WIG7P2S4BV",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "NB72XOF7T0",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "4AUBMX8PIC",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "S80Q2BQWQO",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "XLWZOOK14I",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "23CX8BE1S6",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "J4JDYD7ZMO",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "1Q0785G84B",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "9FKPSH9Q9V",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "5UO5KF0DCU",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "7Y9IK2XSRR",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "88AKZ5B48R",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "1AIRH4RPMU",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "CJASKTV224",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "POWHMYMGHT",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "LSK6176U54",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "943AT9PIA6",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "A987Y8O78Z",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "SVWXPBEBXY",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "ME90Y0OMTA",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "055091JM5K",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "EDUB7JYT4O",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "137KN3UZQQ",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "96OA8ATQRB",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "EPA4SZ3AH0",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "WM0KORRVDB",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "DVJQNTHL1H",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "HQR54GFLLP",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "JOVJZVW6CN",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "5TXJICCEBN",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "UQ6Y10ZI1T",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "L00UULWR02",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "B56I301ZOV",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "IXSGD3B5TW",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "6B5HEYGBGL",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "33CFEL3FTB",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "C6BSFRCIU1",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "RU2GM7KXUN",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "Z65XJG1K0N",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "1LKLCY50IS",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "9ND9P5THRD",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "II0PFLHJO0",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "45YWPRFTP8",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "83Y2M9V2CA",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "DU8PT2J16I",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "1Z0JC64G07",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "CAUU5M935K",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "D20HA6RC3Q",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "KVZK54YK8J",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "XXRRSXS9R1",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "FBB0Y5YABO",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "W1QAHUP1GZ",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "2NYV2X0C82",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "97L9DWDBDB",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "WS0WDW9IOA",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "1NSJIRFCW1",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "JITZ1NQ80L",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "XTJQGE3TFW",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "CY8N1RZPJZ",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "9NZQT09GZ0",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "WJGZERV5S9",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "6NXX5PWPXZ",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "1K0PJYC5XW",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "7DV4W5NOR5",
+        "last_login_days": 5,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "A147LWHKIW",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "HK9O1LH8U7",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "U9LY3N1MKE",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "Z9TGZV3M5B",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "24N620LGFG",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "M8MBT4EQHI",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "54ZSYRFKKF",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "E1AZZC18Z2",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "LODCLUDYJ3",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "QTPC9QQD4D",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "3AH51MIUK8",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "QDDG1G2V41",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "56AA7NWW5K",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "MJ2N67I4A4",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "LP4KT5HUGL",
+        "last_login_days": 20,
+        "app_usage_hours": 100,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "0DB85Z7EZM",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "MTVZWD7EVL",
+        "last_login_days": null,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "AE9Q3O0FEV",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "RPKZ0LZANS",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "YJ7XFAS6TO",
+        "last_login_days": 10,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "HVQKGAMENS",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "JY8UPZIINP",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "Q26YGLB3IM",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "EMUVYSNG5M",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "J4J89X8QU8",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "8ZSJ0KYTWA",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": null
+    },
+    {
+        "customerID": "99VKBIBK8M",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "BN1YQ488NJ",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "1BZJ3EXS0S",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "55R24YR66D",
+        "last_login_days": 1,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "C0D28ZVCBH",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "SK7WSYNY69",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "U2WWF0XBQ8",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "X8XHOAIKVU",
+        "last_login_days": 10,
+        "app_usage_hours": 50,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "OSLW9MW89B",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "Z3E7K9ZFA5",
+        "last_login_days": 5,
+        "app_usage_hours": 50,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "HBH0BURO84",
+        "last_login_days": 20,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "7TC9U2VTD2",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "9OCXK19XCB",
+        "last_login_days": 1,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "Y7H4HZI86A",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "89TNAI8QP1",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "3P3DG69CNR",
+        "last_login_days": 5,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "ADOFHA8UOD",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "KO54X9ADF5",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "DMMI3C9508",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "9FK0OBKTJP",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "THWCI84S8V",
+        "last_login_days": 10,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "KRCD2SXCUN",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "9JKPAJJ0GU",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "AN1Y8N4QJV",
+        "last_login_days": 20,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    },
+    {
+        "customerID": "JI841KZHVN",
+        "last_login_days": 20,
+        "app_usage_hours": 50,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "NNGVAR750C",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "R68NK7OGNL",
+        "last_login_days": 10,
+        "app_usage_hours": null,
+        "preferred_device": null
+    },
+    {
+        "customerID": "QD5MBP7G5Z",
+        "last_login_days": null,
+        "app_usage_hours": 100,
+        "preferred_device": "Mobile"
+    },
+    {
+        "customerID": "QRXBWOECPN",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": "Tablet"
+    },
+    {
+        "customerID": "BUT1RLUSD4",
+        "last_login_days": 1,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "WV7CL365Z1",
+        "last_login_days": null,
+        "app_usage_hours": null,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "MSH118Z73N",
+        "last_login_days": 5,
+        "app_usage_hours": 100,
+        "preferred_device": null
+    },
+    {
+        "customerID": "G03NXP25P7",
+        "last_login_days": null,
+        "app_usage_hours": 200,
+        "preferred_device": "Desktop"
+    },
+    {
+        "customerID": "BW77TYIEDX",
+        "last_login_days": 1,
+        "app_usage_hours": 200,
+        "preferred_device": null
+    }
+]

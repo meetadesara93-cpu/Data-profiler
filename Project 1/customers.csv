@@ -1,0 +1,501 @@
+customerID,Gender,SeniorCitizen,Tenure,MonthlyCharges,TotalCharges,Contract,PaymentMethod,Churn
+GP7R7GX3O7,Female,0,58,89.75,1077.79,Month-to-month,UPI,Yes
+ATN548IYRY,Male,1,42,84.87,,One year,Debit card,Yes
+O5DNIVXDGR,Male,0,32,,2730.08,One year,Credit card,No
+L4S0HXIBDI,Female,0,43,36.29,1704.95,Two year,UPI,Yes
+NKSOU8XASZ,Male,0,52,88.86,7458.42,Two year,Net Banking,Yes
+BX70M343FZ,Male,0,64,40.67,7687.26,One year,Credit card,Yes
+6FX6HZG9CY,Male,0,63,48.12,2327.39,Two year,UPI,No
+MWLVPS0LU1,Male,0,21,92.23,,One year,Net Banking,No
+FNSE45M70F,Female,0,50,79.77,4588.88,Month-to-month,UPI,No
+8S5JKEL9NW,Male,1,54,78.18,322.93,One year,Net Banking,No
+NX6BU190WM,Male,1,50,43.46,3602.88,One year,UPI,No
+FQG9TLCAEC,Male,0,20,94.64,1898.61,Month-to-month,Credit card,No
+X3S10TR6QN,Male,1,65,80.68,690.71,Two year,Debit card,No
+XLUXFFQCL3,Male,1,35,22.68,6678.88,Month-to-month,Debit card,Yes
+K3Z80PX67X,Male,0,16,,564.1,Month-to-month,Credit card,Yes
+MDHGUUD2KF,Male,1,24,70.46,1075.56,One year,Debit card,Yes
+DX0NV92NNF,Male,0,30,22.54,,One year,Net Banking,No
+BGAQM2MRCL,Male,0,63,79.74,3322.47,Month-to-month,Credit card,No
+KD077HSDFV,Female,1,1,45.22,,One year,Debit card,No
+D3BX2P8GSZ,Male,1,68,,,One year,UPI,Yes
+BNIQD71PDW,Male,0,27,103.45,6286.73,One year,Net Banking,No
+RYYUHUP0ZO,Female,1,41,,598.09,Month-to-month,Credit card,No
+Z83B1OE7GR,Female,0,22,63.35,5419.04,Month-to-month,Debit card,Yes
+NLFVVQ18N6,Male,0,64,82.09,7394.49,One year,Net Banking,Yes
+BMOITWDKOG,Male,0,6,,1161.94,Two year,Net Banking,Yes
+3R6N5XA9SU,Female,0,41,,6596.11,One year,UPI,Yes
+HDCWH02PNL,Male,0,42,94.13,3456.11,Month-to-month,UPI,Yes
+FIRZ9NXZ0C,Female,1,23,22.63,2402.45,Month-to-month,UPI,No
+VGC6JTK4DO,Female,0,37,111.05,953.48,One year,Net Banking,Yes
+4SEJ4GZNNJ,Male,1,5,45.99,1815.96,Two year,UPI,No
+17BD13NL7M,Male,0,8,115.58,2680.49,Two year,Debit card,No
+NE39M8FEPP,Female,0,10,39.3,570.22,Two year,Debit card,Yes
+E9F34RLZNM,Female,0,27,42.1,5173.17,Two year,Debit card,Yes
+A6DRU7RIW3,Female,0,47,62.05,,Two year,Net Banking,Yes
+W32HXHY6T2,Female,0,5,36.29,4436.32,One year,Debit card,Yes
+WEHOUVWM97,Male,1,28,51.67,6306.6,One year,Net Banking,No
+4TDVPI579R,Male,1,7,79.87,,Month-to-month,Credit card,Yes
+JA7BI4GCJS,Female,0,24,96.96,6581.24,One year,Debit card,No
+MEHXTN0RDW,Male,0,16,115.51,,Two year,Debit card,Yes
+6C75M8FEAR,Male,0,63,72.11,2726.68,One year,Net Banking,Yes
+4DK9MS1DGO,Female,1,43,,3065.95,Two year,Credit card,Yes
+FWEHIRVA2S,Female,0,44,,4458.82,Month-to-month,Debit card,No
+JIT4793G5S,Male,1,20,,6303.9,One year,Net Banking,No
+34UYL6ZVKC,Female,1,33,67.92,863.42,One year,UPI,No
+FSYFOHV846,Female,1,70,56.76,5600.79,One year,Credit card,Yes
+DOYXZDSD8T,Male,0,1,21.8,3311.64,One year,Credit card,Yes
+F9T1Z4P3DW,Male,1,53,65.14,6258.72,Two year,Net Banking,Yes
+O1QFBXI8CW,Male,0,40,65.86,912.36,Month-to-month,Credit card,No
+TN0GQZO7WM,Female,0,15,53.98,2665.76,One year,Credit card,Yes
+AOE09PAJ0G,Male,0,62,44.52,2531.56,Month-to-month,Credit card,Yes
+F0FSRLI54X,Male,0,20,71.92,7315.07,Month-to-month,UPI,Yes
+KBVYLCKIF2,Male,0,68,119.35,3948.61,Two year,Credit card,No
+W4RWS11UEI,Female,0,35,66.06,5047.53,Two year,UPI,Yes
+SYOIAJFJ6Z,Male,0,69,91.21,3990.66,One year,Debit card,No
+LV4E59XDVP,Male,0,28,37.32,,One year,UPI,No
+IU0LYBOFFL,Female,1,41,113.5,2003.05,One year,Credit card,Yes
+OVUCGO7QFY,Female,0,64,26.13,1371.01,One year,Net Banking,Yes
+8783R1UQ4D,Female,0,40,33.94,1064.63,Month-to-month,UPI,No
+WCTQ0GGCTP,Male,0,20,117.15,3958.85,Month-to-month,UPI,No
+YPVEFU21K6,Female,0,16,81.05,6070.68,Month-to-month,Debit card,No
+LPOK6NQ5UX,Female,0,46,74.46,6385.51,Two year,UPI,Yes
+W2KH56QKQZ,Male,0,23,96.82,6048.0,Two year,UPI,Yes
+Q1AHVT13GE,Female,1,67,,6920.52,One year,Net Banking,No
+59VDDWX8E3,Male,0,52,104.45,3789.16,Two year,UPI,Yes
+83K1ULJ7FN,Male,1,8,73.07,2696.94,Month-to-month,Net Banking,Yes
+O6BNTVCLH3,Female,1,33,32.71,1840.74,One year,Credit card,No
+MB36S2AZ76,Female,0,71,66.48,1292.76,Month-to-month,Debit card,Yes
+9G3KCNA2IY,Female,0,41,88.68,3071.42,Month-to-month,Net Banking,No
+H7A8CQ2L6E,Female,1,17,83.42,7613.21,Month-to-month,Debit card,Yes
+8WCEPPMMJM,Male,1,2,91.09,4328.28,Two year,Debit card,No
+WKPBD8CQED,Female,0,57,23.05,4272.21,Two year,UPI,Yes
+FP2S7PO7TC,Male,0,55,115.73,6326.23,Two year,Net Banking,No
+KEGPZ2H43K,Male,0,52,50.26,1408.51,Month-to-month,Net Banking,Yes
+7ZE2IN2CD5,Female,0,37,82.39,2202.66,One year,Net Banking,No
+SCGXPZEFPI,Female,0,70,56.16,3770.9,One year,Credit card,No
+2FFYHEFS0I,Male,1,18,82.14,1886.58,Month-to-month,Credit card,No
+LYW1D6DJAL,Female,0,36,89.91,4685.19,One year,Debit card,Yes
+W1NNPOJCVZ,Female,1,13,104.39,2063.24,Two year,Credit card,No
+SYP4D765JP,Male,0,40,32.8,7827.1,One year,Net Banking,Yes
+7X8XMLWSOC,Female,0,64,77.39,4118.63,Month-to-month,Credit card,No
+PI0TA1CNIJ,Male,1,2,80.36,,Month-to-month,Debit card,Yes
+C5A441U09J,Male,1,45,102.12,3732.5,Month-to-month,Debit card,No
+X04JZM2O12,Female,0,68,98.28,3905.49,One year,Debit card,No
+BY5P7LVH9R,Male,1,59,33.83,,One year,Net Banking,No
+VZ4U1W46WZ,Male,0,52,52.59,4246.47,Two year,Credit card,No
+8SLO1Q6ADX,Female,0,62,22.87,,One year,Credit card,Yes
+EHKUDG0Z2N,Female,1,21,36.6,6622.11,Month-to-month,Net Banking,Yes
+SLAUWWK5M1,Female,1,12,25.32,6331.22,Two year,Credit card,No
+36G6KDJA7O,Male,0,38,74.48,3960.35,Two year,Debit card,Yes
+8SXHJQ8YIM,Female,0,66,114.53,3269.29,Month-to-month,Credit card,Yes
+7CI67A6OTL,Female,1,12,44.64,,Month-to-month,Credit card,Yes
+GO8WLHKYPH,Male,1,25,104.3,2629.72,Month-to-month,Debit card,Yes
+UJYWDUL944,Male,1,21,37.5,5116.19,Month-to-month,Debit card,No
+PFG1CN872F,Male,0,6,,5890.63,Month-to-month,Net Banking,No
+SNL4H9FJEK,Female,0,28,117.69,5922.89,One year,UPI,No
+AZLF4G3FUG,Male,0,32,78.63,7091.89,Month-to-month,UPI,No
+IWZZ5LUFQ2,Female,1,38,47.33,2572.95,One year,Credit card,No
+YET553560H,Male,0,11,46.15,3117.56,Two year,Net Banking,Yes
+X8S4TJQ5O7,Male,0,56,118.85,2009.58,Two year,Debit card,Yes
+FQD9FILWB5,Male,1,44,115.62,7692.12,Two year,Debit card,Yes
+CUC8CXFCJP,Male,1,16,93.96,1342.96,Month-to-month,Net Banking,No
+FUBNAT5MON,Male,1,36,29.3,5831.44,Two year,Debit card,No
+QHG1FNAORD,Male,0,43,60.76,1853.33,One year,Credit card,Yes
+AVAJ3B366J,Female,1,57,108.44,3913.74,Two year,Net Banking,Yes
+EGT1CSLCWU,Female,1,69,100.61,,Month-to-month,Debit card,No
+6PPMT86ENJ,Female,1,2,,,One year,Credit card,Yes
+0NNQ1A5LOY,Male,1,4,28.32,3318.21,One year,Net Banking,No
+V77CBPEE2S,Female,1,64,20.73,7613.6,One year,UPI,Yes
+J9Q5BG8DXU,Female,0,69,90.1,6541.17,Two year,UPI,Yes
+IDJJATHA15,Female,1,5,107.53,3367.24,Month-to-month,Net Banking,No
+5ZJJGV62XN,Female,1,69,50.28,7327.04,Two year,UPI,No
+0884ZKLMI8,Male,0,35,59.6,1491.71,Two year,Credit card,No
+G52Y4E4BNV,Male,1,47,116.45,5419.49,Month-to-month,Net Banking,No
+UZ26PNEVH2,Male,1,63,67.66,6635.77,One year,Credit card,No
+D8INUUP9K9,Male,1,7,42.56,,Month-to-month,UPI,No
+XPSRX0AVD1,Female,1,66,96.79,5247.62,One year,Credit card,Yes
+HN94IOIN5W,Male,1,13,109.59,5984.75,One year,Debit card,Yes
+S5160YXP39,Female,1,32,91.44,7509.91,Two year,Debit card,No
+LA93ZC1DEI,Male,0,64,33.04,4638.06,Month-to-month,Credit card,No
+AUN96E7N53,Male,1,48,,630.95,Month-to-month,Credit card,No
+6I69B746EC,Female,1,53,24.11,2000.88,Month-to-month,Credit card,No
+4XHTKK1V4S,Male,1,47,78.18,3461.44,Two year,Credit card,Yes
+PKT86CHOQ7,Female,1,51,26.35,7080.88,Two year,Net Banking,Yes
+QUKQXHBSD6,Female,0,2,,539.24,One year,Debit card,Yes
+0CUZ4B1658,Female,0,41,,5476.58,Two year,Debit card,No
+VP9A3O7EZ4,Female,1,27,84.49,6196.88,Month-to-month,Credit card,No
+84ZV968QV8,Male,1,1,115.53,3145.48,One year,UPI,No
+IVN9VMYGOD,Male,1,4,32.9,3653.05,One year,Credit card,Yes
+1A9IL2V8DM,Male,0,14,77.82,5101.94,Two year,Credit card,Yes
+DTE3S1ZUOA,Female,1,9,71.72,6321.22,Month-to-month,Debit card,No
+2CSGELP1YL,Female,1,41,55.81,6896.99,One year,Debit card,Yes
+DVVCGQET5K,Male,1,33,46.38,5771.55,One year,Debit card,No
+AGTA54YCPX,Female,1,6,67.4,,Two year,Debit card,Yes
+ZFQKKQE75I,Female,1,4,109.88,1299.49,Month-to-month,Credit card,No
+FDXUL5ZQ58,Male,0,3,92.65,3221.2,Month-to-month,Debit card,No
+FGO3Y4L9IA,Male,0,44,,2043.63,Month-to-month,Debit card,Yes
+VC82E3QFHE,Female,1,39,110.72,4045.73,One year,Net Banking,Yes
+J0UYNAV6FQ,Female,1,5,71.44,4047.07,Two year,Debit card,Yes
+XS6CNDQ0HM,Female,0,49,119.66,6457.49,Two year,Debit card,No
+YGFWQ96ED4,Male,1,40,42.29,103.03,Month-to-month,Credit card,No
+9T35V8THCL,Female,0,46,68.47,3480.15,One year,Debit card,Yes
+EHZ9BII41W,Male,1,51,,5370.1,Two year,Net Banking,Yes
+379S744ETX,Male,0,51,37.23,1469.12,One year,UPI,No
+7HQ0R83ZTA,Male,1,19,86.75,5428.48,One year,Credit card,No
+ZG8GSFR7LL,Male,1,25,81.88,6156.1,One year,Debit card,Yes
+VQ4YWIT6VY,Female,1,7,70.05,5429.24,Month-to-month,Net Banking,No
+CZJPXE06LS,Male,1,25,105.38,3394.88,One year,Debit card,No
+0PDQABMABP,Male,0,54,45.65,1475.56,Month-to-month,Net Banking,Yes
+X2739A3FLA,Male,1,59,71.91,6275.72,Two year,UPI,Yes
+LB7W3I2RDK,Male,0,29,23.13,1680.0,Two year,Credit card,No
+P38HLW9Z43,Male,0,46,114.13,2512.99,Two year,Credit card,No
+IDOXYOY8M8,Male,0,71,118.37,,Month-to-month,Debit card,Yes
+GEZPVLI2NL,Female,1,70,,846.54,Two year,Net Banking,Yes
+XBJK6NURSH,Male,0,28,,,Two year,Net Banking,Yes
+MQJGO59RBX,Male,1,62,68.58,4908.88,Two year,Net Banking,Yes
+DRTUSX33P3,Female,1,9,64.76,2861.37,One year,UPI,No
+UQHH8XO6HV,Female,1,57,,2796.21,Two year,UPI,Yes
+5PGZPD4ANL,Female,1,53,,5803.58,Two year,UPI,No
+P7E0IR110G,Female,0,70,46.35,,One year,UPI,Yes
+W1UMLW3GB1,Male,0,34,105.3,6358.35,One year,Net Banking,No
+TPE723OG4P,Female,0,3,71.13,650.5,One year,Net Banking,No
+WBSOYZF9EP,Female,1,62,113.42,2061.92,One year,Net Banking,No
+URFWDNJSME,Female,0,71,,5439.42,One year,Debit card,Yes
+WQCDJ04UGL,Female,0,24,26.5,,Two year,Credit card,No
+6U0S7HO3JM,Female,1,54,31.95,312.1,Month-to-month,Debit card,Yes
+HP8OZKR6EM,Female,0,27,34.4,4029.8,One year,Debit card,Yes
+13XSCYBZK3,Female,1,71,31.61,3438.65,Month-to-month,Debit card,Yes
+DQY00JS4MH,Female,0,32,34.29,,One year,UPI,Yes
+EHIJ2X0LLQ,Female,1,9,116.63,6160.38,Two year,Net Banking,No
+8CB25D2W1P,Male,1,30,,7374.18,Two year,Credit card,No
+1VNEWR94K6,Male,0,59,57.72,4568.21,One year,Net Banking,No
+BOR5CUKL0N,Male,0,41,34.96,,Two year,Credit card,No
+M10ZST8GHQ,Female,0,41,39.41,5855.21,Two year,Debit card,Yes
+TC9IUHS4Z1,Female,1,11,38.42,6907.82,Two year,UPI,Yes
+GXV4ZRCWP2,Male,1,19,45.83,1516.78,Month-to-month,Net Banking,Yes
+EKNXCLWUAN,Male,1,35,47.78,,Two year,Credit card,No
+K2F4M0UOKH,Male,1,10,21.94,3555.32,Month-to-month,UPI,No
+8GMHKV8WOC,Female,0,12,,6429.11,One year,Credit card,Yes
+KVBJGJHEMX,Female,1,15,22.52,7553.73,Two year,UPI,Yes
+I7CZ4I5KL8,Female,1,38,95.61,5389.92,Month-to-month,Net Banking,Yes
+XEUYO0E1PH,Male,1,52,66.99,4218.79,Month-to-month,Debit card,No
+M0PQN1H2PS,Male,0,2,,,Month-to-month,Net Banking,Yes
+ZTG9CZQSPO,Female,0,32,111.27,3187.72,Two year,UPI,Yes
+QLTU8QJXNS,Male,0,41,48.41,5968.24,Two year,Debit card,No
+XRRAQ8X43W,Female,0,26,117.94,2190.42,One year,Credit card,Yes
+SXEM1DPLVM,Male,1,48,35.41,1720.74,Two year,Debit card,No
+GHS0NU2754,Female,0,60,113.84,2899.7,One year,Debit card,Yes
+S78HGBMXZY,Female,1,61,69.22,694.04,Month-to-month,Credit card,No
+VRKAMJYRTM,Male,0,58,78.68,3534.18,Month-to-month,Net Banking,No
+W9PDRZ1UV7,Male,0,64,102.86,4553.43,Month-to-month,UPI,Yes
+Z75DZHB930,Male,1,41,44.41,167.17,One year,Net Banking,No
+U2HYHIBXAQ,Female,0,55,61.73,7171.78,Two year,UPI,No
+4SIIGWC13T,Male,0,7,51.04,,One year,Credit card,No
+J9F6V1O4NZ,Female,1,57,26.63,7809.11,One year,Credit card,No
+JJTWC6RU2T,Male,1,71,90.43,6247.36,One year,UPI,No
+A0E1KYUDU9,Male,0,53,86.79,2361.08,Month-to-month,Credit card,Yes
+SJDXVRGPQ2,Male,0,53,42.1,,Two year,UPI,Yes
+B7HMIWQCFW,Female,0,54,112.41,380.15,Month-to-month,Credit card,No
+CKCRC9VVQR,Female,1,23,84.67,7549.68,Two year,UPI,No
+TJL12X7N1E,Female,0,33,30.79,3985.68,Month-to-month,UPI,Yes
+XN6EIBGJQ8,Female,0,15,44.43,7172.06,One year,Debit card,No
+CCZ7NVUT4F,Male,0,26,65.68,6651.91,Month-to-month,Net Banking,Yes
+NWAB0SKVH1,Male,0,50,114.19,5020.04,Month-to-month,Credit card,No
+JWJPYT77Y9,Male,1,15,66.93,1596.79,Two year,Debit card,Yes
+ZYI31CP24C,Male,0,45,41.62,5217.61,One year,Debit card,Yes
+4V5MD6WM56,Female,0,22,114.29,3241.03,Month-to-month,Debit card,No
+0GGK2TVCD1,Male,0,26,29.2,2228.33,One year,Credit card,No
+Z1FQIU5NJE,Female,1,59,43.93,5887.34,Month-to-month,Debit card,No
+S2LOXA2XI6,Male,1,32,79.37,,Month-to-month,Debit card,No
+MVFY5FWEPN,Female,0,2,28.08,4632.24,One year,Net Banking,No
+4IYO1L2BWN,Female,0,7,76.16,7483.67,Month-to-month,Debit card,Yes
+MR70UUA4SL,Female,1,29,72.62,4207.51,Two year,Credit card,Yes
+OPHZPW1LH3,Male,0,55,51.51,4605.06,Month-to-month,UPI,Yes
+4NPCAXQZCV,Male,1,31,36.86,5396.02,One year,Debit card,Yes
+MMY1PQWLQ2,Male,0,5,115.7,4502.8,Two year,Credit card,No
+UXV59JXMJV,Female,1,29,59.0,3021.04,Month-to-month,Net Banking,Yes
+FLXQ7I2TTI,Female,1,10,,1872.77,One year,Credit card,No
+MC4UA63G4E,Female,1,64,43.5,3500.11,One year,Credit card,Yes
+INXOA0DS3O,Female,0,5,90.74,6042.46,Month-to-month,UPI,Yes
+1MDYQNU7LF,Female,0,40,32.58,5557.09,One year,Net Banking,Yes
+7DWF6YUQLM,Male,0,10,39.22,4317.33,Two year,UPI,Yes
+WX2QQW8O43,Male,1,18,105.54,3608.6,Month-to-month,Debit card,Yes
+2X59CG6XRH,Female,0,7,,3937.94,Month-to-month,UPI,No
+FO8HCLBEL4,Male,1,38,102.91,4952.33,One year,Net Banking,Yes
+1B963R87SH,Female,1,8,41.73,,One year,Credit card,No
+5BJNYN7W1B,Male,1,64,87.17,573.14,Month-to-month,Credit card,No
+22GVQ0D50P,Female,0,36,92.21,4965.97,Two year,Net Banking,Yes
+E8SOOY4GOM,Female,0,10,79.13,2216.97,Two year,Credit card,Yes
+WWA3HJD46X,Female,0,19,65.17,5534.26,Two year,UPI,Yes
+QEW5FKPNCM,Male,1,31,112.25,5401.26,Two year,Debit card,Yes
+TYO69QB4TY,Female,0,56,106.61,,One year,UPI,No
+MS5QQBLHFA,Female,0,66,,7610.07,Two year,Credit card,No
+UX3E19CDK8,Female,0,17,49.57,2195.65,One year,Credit card,No
+3769J4MY3E,Male,1,27,78.56,1073.54,One year,UPI,Yes
+LMZFELU1F4,Male,1,14,36.57,2952.23,Two year,Net Banking,No
+G2W805K99J,Male,0,35,26.59,3576.84,Month-to-month,UPI,No
+6VZIVO3D9V,Female,1,4,68.19,6313.89,Two year,UPI,Yes
+8HVQPMJQ77,Male,0,39,101.1,5270.91,One year,Credit card,No
+BCEVPT3Q8Y,Male,0,39,47.56,,Month-to-month,Net Banking,No
+VI3KEEQTH8,Female,1,17,77.58,1657.62,One year,Net Banking,Yes
+ER8QAXUPIW,Female,1,29,97.95,,Two year,Net Banking,No
+KV1VUI6A0C,Female,1,42,56.9,1119.01,Two year,Credit card,No
+WVB7Y954I1,Female,0,30,108.63,7632.43,Month-to-month,Net Banking,Yes
+6CA2R5CX99,Female,0,57,92.61,2094.0,One year,UPI,No
+DD3RYH8MQN,Male,0,53,86.56,600.83,Two year,Net Banking,No
+06SS9KJP5P,Female,0,58,,4843.79,One year,Debit card,No
+33IHP1ZJIH,Male,1,13,37.3,2015.64,One year,UPI,Yes
+A6EFIVDA93,Male,0,30,85.42,3221.39,One year,Net Banking,No
+MJQ4D2TRLA,Female,1,62,43.56,7831.12,Month-to-month,Net Banking,Yes
+X0DJJN1L9C,Female,0,24,74.78,4328.41,One year,Debit card,No
+95FPF1UK4O,Male,1,23,83.77,7749.61,One year,Credit card,No
+VBCTY5LILN,Male,1,1,23.54,4885.73,Month-to-month,UPI,Yes
+ZKIAI5OX4L,Female,0,19,38.92,2031.34,Month-to-month,UPI,Yes
+TVRZ4OZOL4,Female,0,70,113.33,7287.5,Two year,Credit card,No
+NKJUL5EL8V,Male,0,41,111.37,7672.43,Two year,Credit card,No
+3HZ2C1QMUD,Male,1,3,,5639.81,One year,Net Banking,Yes
+XOKUQ8SJOP,Female,0,46,110.77,1838.73,One year,Debit card,Yes
+D20KOPQ9Y8,Female,1,16,53.54,2797.25,Two year,Credit card,No
+CUP147PENR,Male,1,3,61.95,4682.71,Two year,UPI,Yes
+EDJR7IXNWK,Male,1,43,23.74,5726.69,Month-to-month,Debit card,Yes
+WUB50VQQSF,Female,0,7,112.5,2819.48,One year,Net Banking,Yes
+548U1G19LQ,Male,0,50,48.45,,Month-to-month,UPI,No
+R68XL5IA9D,Male,0,6,58.24,7247.81,Month-to-month,UPI,No
+UU8RTBTYWC,Female,0,56,57.95,,One year,Debit card,No
+6GTC0JJYQP,Female,0,71,,7429.53,Two year,Net Banking,Yes
+EGZ1YEXBEH,Male,1,60,90.54,3697.59,One year,Debit card,No
+EMB2OZG9OT,Male,1,32,89.61,1055.41,One year,Credit card,No
+XVASOYTFG3,Female,1,48,114.36,,Month-to-month,UPI,Yes
+4ZHZ2S4Z1W,Female,1,16,51.95,2553.26,Two year,Debit card,No
+W1XTFVSN6V,Female,1,30,40.04,2100.57,Two year,UPI,No
+4EIWQ5U5AI,Male,0,56,88.91,356.67,Month-to-month,Debit card,Yes
+L8ERBTZEIS,Male,1,2,114.39,4244.39,One year,UPI,Yes
+07P24GZ7EB,Female,1,34,76.01,6063.78,Month-to-month,Debit card,No
+TSH1CUXWY2,Female,1,13,69.93,4659.55,Two year,UPI,Yes
+V50J9PFDPD,Male,1,62,27.22,7714.32,Month-to-month,Net Banking,Yes
+O6F8BWSH2P,Female,1,64,26.93,3091.05,One year,UPI,No
+1I4HSAA9Z1,Male,0,62,91.44,2183.17,Month-to-month,Net Banking,No
+AEVWEFTFJ9,Female,0,38,43.42,5819.4,Two year,Net Banking,Yes
+EYVLQCR4VR,Male,1,44,67.65,684.76,One year,Credit card,No
+PMBTOSVIF7,Female,1,1,47.28,5357.08,Month-to-month,Net Banking,Yes
+C6HDFXMRCJ,Female,0,54,96.62,3958.56,One year,Credit card,No
+U7G7P91UJH,Male,1,64,100.08,6271.89,One year,Net Banking,No
+30IL28MT58,Female,1,9,41.78,6913.72,Month-to-month,UPI,No
+K5T1P21L3L,Female,0,4,71.38,4324.97,Month-to-month,Debit card,Yes
+L0M7Z7A99Q,Female,0,11,100.94,7125.64,One year,Debit card,Yes
+42CWTU0L6K,Male,1,25,81.64,3911.41,One year,Net Banking,No
+MPS7THYTUF,Male,0,11,49.48,3644.52,Month-to-month,Debit card,No
+KWPSR0AX6Q,Male,0,57,115.16,7935.73,Month-to-month,UPI,No
+1B5ZEDNHIL,Male,1,69,87.2,2885.05,Month-to-month,Net Banking,No
+7VGBUZINCT,Male,0,53,40.09,4059.74,Month-to-month,UPI,No
+GT9GPUNEN3,Female,1,13,93.5,2772.11,Two year,Credit card,Yes
+5FC01YAMA7,Female,0,20,34.23,,Month-to-month,Credit card,Yes
+94Q1EVK7CQ,Female,0,22,64.81,263.08,One year,Debit card,Yes
+1OPX7FMMH9,Male,0,31,109.74,5501.62,Two year,UPI,No
+QHE78NGXJC,Female,0,58,77.79,,Month-to-month,Credit card,Yes
+ANMXY0SHA2,Female,1,28,116.91,3451.64,Month-to-month,Net Banking,No
+6U56ZZW66X,Male,1,34,,,Month-to-month,Debit card,Yes
+N1ZDKRQS14,Male,1,70,112.76,753.88,One year,Debit card,Yes
+8GJ7OAQCGW,Male,1,28,21.7,190.66,Month-to-month,Debit card,Yes
+K8J59BQE6L,Male,0,15,61.26,6326.84,Month-to-month,Debit card,Yes
+EUO6E35IHF,Female,1,60,37.1,,One year,Net Banking,No
+JMI6NBKCZ9,Female,0,24,20.25,3464.56,One year,Credit card,Yes
+EY76ZGL5EM,Male,1,6,46.0,3779.97,Month-to-month,Net Banking,No
+R0YX7BNMG9,Male,1,69,59.75,1398.63,Month-to-month,UPI,Yes
+TXBOA2X1C5,Female,0,39,92.18,5370.54,Month-to-month,Credit card,No
+DUH7XK7892,Male,1,41,25.05,4638.14,One year,Credit card,No
+K3GG3568W5,Female,0,13,82.02,1599.69,One year,Net Banking,Yes
+XQZP589MD6,Male,0,41,52.75,3365.41,Month-to-month,Net Banking,Yes
+B6IX64X8SK,Female,1,67,81.99,2099.07,One year,Debit card,Yes
+STLNM8F1PH,Female,0,16,56.42,7958.55,Two year,UPI,No
+31Z8HBVSJ1,Female,1,10,38.13,637.72,Two year,UPI,No
+JJ5ILH0ZNP,Female,0,29,69.12,3303.75,Month-to-month,UPI,No
+BJC6V17MSP,Male,1,42,108.65,3205.75,One year,Net Banking,No
+UGF49EFSLD,Male,1,8,58.56,2202.57,One year,Net Banking,No
+0IML9O2V80,Male,0,3,44.86,,One year,Credit card,Yes
+8FP21VNAYD,Male,0,46,41.43,4613.64,Month-to-month,UPI,No
+6W47YR0VPF,Female,1,6,49.53,3655.48,One year,UPI,Yes
+3X5SNZWGUI,Male,0,39,40.41,380.69,One year,UPI,Yes
+9WV205PDXX,Male,0,38,39.97,4262.29,Two year,Net Banking,No
+NH62ZK8827,Female,1,10,90.07,254.01,Month-to-month,Net Banking,Yes
+XFPETJOY88,Male,0,44,53.59,3656.74,Two year,UPI,Yes
+3WW9HOB4LI,Male,0,1,117.95,412.65,Month-to-month,UPI,No
+XERFCALHXC,Male,1,22,40.73,2943.42,Month-to-month,UPI,Yes
+4NZ0JVGGDP,Male,1,21,115.53,1332.87,Two year,Credit card,Yes
+P6ZSIJ2K3T,Male,0,34,80.11,2488.45,Month-to-month,Debit card,No
+2IOLWXIQZ6,Male,0,54,78.95,526.75,Two year,Net Banking,No
+A0G6VIKD99,Male,0,20,69.93,6228.01,Month-to-month,Net Banking,No
+416BTK6FKA,Female,0,70,37.49,301.11,Two year,UPI,Yes
+B06TOETFAE,Female,0,20,21.04,242.09,One year,Credit card,Yes
+L36KHXN9ZY,Male,0,23,,7932.57,One year,Debit card,No
+AGH6130Z3C,Male,0,69,28.23,2902.09,Two year,UPI,No
+E2R48A1DKQ,Female,1,24,76.34,3254.06,One year,Credit card,Yes
+BQJDULAH8B,Female,1,34,118.92,5201.13,Month-to-month,Debit card,Yes
+X1UIYXA3GY,Female,1,10,20.04,7981.18,Two year,Debit card,Yes
+NPR07Y6RIU,Female,1,16,,2330.42,Two year,UPI,No
+2QFHEZQIH5,Female,1,60,106.24,6760.66,One year,Debit card,No
+O6L2581IL5,Female,0,51,,2858.72,Month-to-month,Debit card,No
+G10O0FVZDP,Male,1,6,75.78,4630.96,One year,Net Banking,Yes
+AWUKFRYJ38,Male,0,39,76.06,2664.94,Two year,Debit card,Yes
+HOVFD3Q0FT,Male,0,30,118.02,,Month-to-month,UPI,Yes
+S0K6Y2SB72,Male,0,53,103.7,4071.96,One year,Debit card,Yes
+JNCKBV20YD,Female,0,69,38.5,3744.67,Month-to-month,UPI,No
+GPTP226YJG,Male,0,66,63.31,7858.09,One year,Debit card,Yes
+B2VV95Y1YE,Male,1,32,77.6,910.86,Month-to-month,UPI,Yes
+OW2QA8TT4B,Male,0,51,93.63,5493.91,One year,Net Banking,No
+L42C4YUX4P,Male,1,70,100.21,7636.81,Two year,Credit card,No
+CJS5N3YUPQ,Male,0,1,111.74,7637.08,One year,Credit card,Yes
+RCMSHQXZIY,Female,1,47,,5275.07,Two year,Net Banking,Yes
+86YVNJRH81,Male,0,52,,6742.74,Two year,Net Banking,No
+VZTGI8F6Z1,Female,0,38,21.89,515.76,Month-to-month,Credit card,No
+A0ZDN1751J,Male,1,56,75.03,6945.66,One year,Net Banking,Yes
+27VO0B7R2Y,Female,1,14,52.03,2784.3,Month-to-month,Debit card,Yes
+1HT659YZ10,Male,0,33,105.18,6597.69,Month-to-month,Credit card,No
+QXXAVO77ZF,Female,0,70,39.14,2112.89,One year,Net Banking,Yes
+O410W5Z4XH,Male,1,17,66.15,7237.72,One year,Credit card,No
+9H0QLFR73Q,Female,1,65,61.41,5385.7,Month-to-month,Debit card,No
+IJBPJM1PAW,Female,0,10,,4282.81,Month-to-month,Credit card,Yes
+HW3DKT51QH,Female,1,62,74.79,602.47,One year,UPI,Yes
+VH7SMETYEU,Female,1,13,,624.95,Month-to-month,Credit card,No
+8NL6LLE8E1,Male,1,10,107.05,,Two year,Debit card,Yes
+E5D5IHFE8Z,Male,1,21,,1826.49,Two year,Debit card,No
+QVM9GMIMJK,Female,0,36,52.09,,One year,Debit card,No
+TO041747DW,Female,0,30,36.51,1565.0,Two year,Net Banking,No
+ENNWLPVCHX,Male,1,68,77.31,2234.06,Two year,Credit card,No
+O8YRL9RUQO,Female,1,3,,5665.81,Month-to-month,Credit card,No
+P627VS6OBW,Female,1,3,83.78,3968.58,Two year,Credit card,No
+16TNIWKHWG,Female,0,11,50.48,5689.85,One year,Net Banking,No
+4K28U03PX1,Male,1,10,82.71,570.08,Two year,Net Banking,No
+RJ9PYY4PQJ,Female,0,54,40.58,4428.0,Two year,Debit card,Yes
+MFXU102QO4,Male,0,36,82.52,6614.48,One year,UPI,No
+KH6XGTYJDW,Female,0,35,47.69,2968.11,One year,Debit card,No
+787J3Q849Z,Male,0,36,48.54,2703.82,One year,Credit card,Yes
+6RKBNWWGZ5,Male,0,8,112.87,699.82,One year,Net Banking,Yes
+AVWZZDHL4P,Female,0,52,72.85,7876.44,Month-to-month,Debit card,Yes
+W1QS3YTJTT,Male,1,67,118.45,686.45,Two year,Net Banking,Yes
+BUQYMBMP18,Male,1,55,119.72,7399.61,One year,Credit card,Yes
+WIG7P2S4BV,Female,0,51,93.44,1313.05,Two year,Credit card,Yes
+NB72XOF7T0,Male,0,71,,5599.52,Month-to-month,Net Banking,No
+4AUBMX8PIC,Female,1,56,83.78,1119.36,Month-to-month,Debit card,No
+S80Q2BQWQO,Male,0,67,77.74,432.03,Two year,Credit card,Yes
+XLWZOOK14I,Female,1,6,89.0,2253.58,Month-to-month,Net Banking,Yes
+23CX8BE1S6,Female,0,31,118.9,4887.15,Two year,Net Banking,No
+J4JDYD7ZMO,Male,0,70,105.65,3754.23,Month-to-month,Credit card,No
+1Q0785G84B,Male,1,70,41.77,,One year,Debit card,No
+9FKPSH9Q9V,Male,1,35,65.08,7439.84,One year,Debit card,No
+5UO5KF0DCU,Female,0,52,68.84,,One year,UPI,No
+7Y9IK2XSRR,Female,1,21,60.67,3940.68,Two year,Credit card,Yes
+88AKZ5B48R,Female,1,23,22.29,1136.75,Month-to-month,Net Banking,Yes
+1AIRH4RPMU,Female,1,63,119.95,7131.33,Two year,Credit card,Yes
+CJASKTV224,Female,0,18,35.29,6402.28,One year,Net Banking,Yes
+POWHMYMGHT,Male,0,19,51.97,3558.18,Two year,Debit card,No
+LSK6176U54,Female,0,63,61.75,4161.65,Two year,UPI,Yes
+943AT9PIA6,Male,1,42,40.66,873.13,Month-to-month,Debit card,Yes
+A987Y8O78Z,Female,0,2,103.66,7758.22,One year,UPI,No
+SVWXPBEBXY,Female,1,35,115.61,,Two year,Credit card,No
+ME90Y0OMTA,Male,1,60,43.46,260.03,One year,UPI,Yes
+055091JM5K,Female,0,18,102.03,7448.5,Month-to-month,UPI,No
+EDUB7JYT4O,Female,1,20,108.7,2020.09,Two year,UPI,No
+137KN3UZQQ,Male,0,37,83.67,,One year,Credit card,No
+96OA8ATQRB,Male,1,62,72.12,,Month-to-month,UPI,Yes
+EPA4SZ3AH0,Male,0,39,40.21,,One year,Debit card,Yes
+WM0KORRVDB,Female,0,1,77.81,6249.96,Month-to-month,Debit card,No
+DVJQNTHL1H,Female,0,41,24.74,792.62,One year,Net Banking,Yes
+HQR54GFLLP,Female,1,4,90.71,489.51,One year,Credit card,Yes
+JOVJZVW6CN,Female,0,62,90.86,2032.44,One year,UPI,Yes
+5TXJICCEBN,Female,0,40,79.65,4528.49,Two year,Credit card,Yes
+UQ6Y10ZI1T,Male,0,46,,910.12,One year,Net Banking,Yes
+L00UULWR02,Male,0,48,99.21,7758.8,One year,Debit card,No
+B56I301ZOV,Female,0,26,57.8,7873.74,Month-to-month,UPI,Yes
+IXSGD3B5TW,Male,1,36,110.38,7665.99,Month-to-month,Debit card,No
+6B5HEYGBGL,Female,1,44,46.78,2731.28,One year,Credit card,No
+33CFEL3FTB,Male,1,31,56.01,5341.3,One year,UPI,No
+C6BSFRCIU1,Male,1,69,73.92,4107.05,Month-to-month,Net Banking,Yes
+RU2GM7KXUN,Female,1,37,67.51,7543.15,One year,Debit card,No
+Z65XJG1K0N,Female,0,43,79.77,6345.79,Month-to-month,Credit card,No
+1LKLCY50IS,Male,0,20,22.01,3114.02,Month-to-month,Net Banking,Yes
+9ND9P5THRD,Male,1,48,72.37,7373.79,Two year,Credit card,Yes
+II0PFLHJO0,Female,1,26,58.73,4228.06,Month-to-month,Credit card,No
+45YWPRFTP8,Male,1,3,89.18,1906.56,Two year,Debit card,No
+83Y2M9V2CA,Female,1,11,53.78,514.41,One year,Debit card,No
+DU8PT2J16I,Female,1,5,,7556.06,One year,UPI,No
+1Z0JC64G07,Female,1,3,62.08,1945.61,Month-to-month,UPI,Yes
+CAUU5M935K,Female,0,37,101.56,3623.14,Two year,Net Banking,No
+D20HA6RC3Q,Male,1,16,69.84,2498.92,Two year,UPI,No
+KVZK54YK8J,Female,1,27,76.3,511.52,Month-to-month,Debit card,Yes
+XXRRSXS9R1,Male,1,13,36.83,900.56,Month-to-month,Credit card,No
+FBB0Y5YABO,Female,1,9,110.73,2708.58,Month-to-month,UPI,Yes
+W1QAHUP1GZ,Male,0,31,103.63,3340.49,One year,Credit card,Yes
+2NYV2X0C82,Female,1,67,63.83,4483.37,Two year,Credit card,Yes
+97L9DWDBDB,Male,1,30,89.73,1788.95,Two year,Credit card,No
+WS0WDW9IOA,Male,0,30,73.67,5204.47,Two year,Net Banking,Yes
+1NSJIRFCW1,Male,0,1,38.96,241.48,Two year,Debit card,No
+JITZ1NQ80L,Female,1,15,106.68,7565.86,Two year,Debit card,Yes
+XTJQGE3TFW,Male,0,2,30.8,760.86,One year,Net Banking,No
+CY8N1RZPJZ,Female,0,53,57.53,5254.66,Month-to-month,Credit card,Yes
+9NZQT09GZ0,Male,1,15,108.7,3149.75,Two year,UPI,Yes
+WJGZERV5S9,Male,1,39,70.32,6289.71,One year,Debit card,Yes
+6NXX5PWPXZ,Male,0,35,115.55,6474.81,One year,Debit card,Yes
+1K0PJYC5XW,Female,1,20,33.41,3446.43,Month-to-month,Credit card,No
+7DV4W5NOR5,Male,1,60,,1870.85,Two year,Net Banking,No
+A147LWHKIW,Female,1,31,41.18,,Two year,UPI,Yes
+HK9O1LH8U7,Female,0,27,102.29,1320.69,Month-to-month,Net Banking,No
+U9LY3N1MKE,Female,1,51,99.21,5333.71,Month-to-month,Credit card,Yes
+Z9TGZV3M5B,Male,0,68,88.71,1690.74,Month-to-month,Debit card,Yes
+24N620LGFG,Female,1,61,43.45,3652.91,One year,Net Banking,No
+M8MBT4EQHI,Female,1,57,97.28,4101.18,Month-to-month,Net Banking,No
+54ZSYRFKKF,Male,1,68,52.86,7144.75,Month-to-month,Credit card,Yes
+E1AZZC18Z2,Female,0,6,57.91,2376.61,Two year,Credit card,No
+LODCLUDYJ3,Female,1,37,107.8,5102.22,Month-to-month,UPI,Yes
+QTPC9QQD4D,Female,0,37,46.69,650.87,Two year,Credit card,Yes
+3AH51MIUK8,Female,1,52,,6415.79,One year,Debit card,No
+QDDG1G2V41,Female,1,31,38.88,3072.1,Two year,Credit card,Yes
+56AA7NWW5K,Female,1,71,26.06,6439.88,One year,Debit card,Yes
+MJ2N67I4A4,Male,1,16,50.32,2558.56,One year,Debit card,No
+LP4KT5HUGL,Male,1,8,54.25,4731.92,Month-to-month,Credit card,No
+0DB85Z7EZM,Male,1,15,114.79,881.97,Two year,Debit card,Yes
+MTVZWD7EVL,Female,0,24,27.65,2780.0,Two year,UPI,Yes
+AE9Q3O0FEV,Male,1,4,114.52,2503.21,One year,Credit card,No
+RPKZ0LZANS,Female,1,70,49.35,3365.23,One year,Debit card,Yes
+YJ7XFAS6TO,Male,1,22,51.89,6641.96,Month-to-month,UPI,No
+HVQKGAMENS,Male,0,57,,2165.92,Two year,Credit card,Yes
+JY8UPZIINP,Female,0,12,33.63,7757.42,Two year,Debit card,Yes
+Q26YGLB3IM,Female,1,23,50.02,6089.87,Two year,Net Banking,No
+EMUVYSNG5M,Male,0,41,,1441.92,Two year,Credit card,No
+J4J89X8QU8,Female,1,66,63.23,5402.91,One year,Credit card,No
+8ZSJ0KYTWA,Female,1,42,83.8,2540.17,Two year,Net Banking,Yes
+99VKBIBK8M,Male,1,36,62.86,7388.08,Month-to-month,Credit card,Yes
+BN1YQ488NJ,Female,0,62,69.68,306.48,One year,Debit card,No
+1BZJ3EXS0S,Male,1,42,89.33,4156.02,Two year,Net Banking,Yes
+55R24YR66D,Male,1,58,83.33,4085.8,One year,UPI,No
+C0D28ZVCBH,Female,1,49,81.52,7929.12,Month-to-month,Debit card,Yes
+SK7WSYNY69,Female,0,1,56.5,3473.91,One year,Debit card,No
+U2WWF0XBQ8,Male,1,23,103.81,955.43,Two year,Credit card,Yes
+X8XHOAIKVU,Female,1,63,74.09,504.74,One year,Debit card,No
+OSLW9MW89B,Female,0,70,70.51,5053.43,One year,Net Banking,Yes
+Z3E7K9ZFA5,Female,1,37,50.97,6975.46,One year,Debit card,No
+HBH0BURO84,Female,1,31,23.94,7056.11,Month-to-month,UPI,No
+7TC9U2VTD2,Female,0,35,115.16,7425.61,Month-to-month,Credit card,Yes
+9OCXK19XCB,Male,0,31,76.46,7636.61,Month-to-month,Debit card,No
+Y7H4HZI86A,Male,1,71,,7531.65,Month-to-month,UPI,Yes
+89TNAI8QP1,Male,1,34,82.22,5358.06,Month-to-month,UPI,No
+3P3DG69CNR,Female,1,63,,7902.66,One year,Debit card,Yes
+ADOFHA8UOD,Male,1,9,22.84,2352.19,Month-to-month,UPI,Yes
+KO54X9ADF5,Female,1,45,36.18,1048.71,Two year,Credit card,No
+DMMI3C9508,Male,0,27,40.69,1783.19,One year,Net Banking,Yes
+9FK0OBKTJP,Female,0,9,23.16,6384.8,Month-to-month,Credit card,Yes
+THWCI84S8V,Female,0,18,94.93,3718.25,Two year,Net Banking,Yes
+KRCD2SXCUN,Male,1,5,26.82,154.49,Two year,Net Banking,No
+9JKPAJJ0GU,Male,1,11,76.37,7434.4,Two year,Debit card,Yes
+AN1Y8N4QJV,Male,0,63,84.72,1402.06,Month-to-month,Net Banking,No
+JI841KZHVN,Male,1,4,111.25,2383.49,Two year,Credit card,No
+NNGVAR750C,Male,0,20,63.79,5760.42,Month-to-month,Debit card,Yes
+R68NK7OGNL,Male,0,24,65.79,760.55,Two year,Credit card,No
+QD5MBP7G5Z,Male,1,41,47.15,1878.0,One year,Debit card,Yes
+QRXBWOECPN,Male,0,5,76.08,379.38,Month-to-month,Debit card,Yes
+BUT1RLUSD4,Female,1,69,94.38,6461.06,Two year,UPI,No
+WV7CL365Z1,Male,1,67,94.82,3862.28,One year,UPI,No
+MSH118Z73N,Male,1,43,108.64,875.6,One year,Debit card,Yes
+G03NXP25P7,Female,0,40,105.96,5545.16,One year,Net Banking,Yes
+BW77TYIEDX,Female,1,32,40.18,3740.68,Month-to-month,Debit card,Yes
